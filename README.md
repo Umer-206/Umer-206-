@@ -180,13 +180,14 @@ Allied School System &nbsp;&nbsp;<code>2018 – 2019</code>
 
 | &nbsp; | Certification | Issuing Organization |
 |:---:|---|---|
+| <img src="images/Huawei_logo.png" height="36"/> | Huawei Certified Cloud Developer Associate – AI | Huawei |
 | <img src="images/University_of_Maryland_logo.png" height="36"/> | AI and Career Empowerment | University of Maryland |
+| <img src="images/Dubai_Future_Foundation_logo.png" height="36"/> | One Million Prompters Initiative | Dubai Future Foundation |
 | <img src="images/LangChain_logo.png" height="36"/> | LangGraph Essentials – Python | LangChain |
 | <img src="images/Simplilearn_logo.png" height="36"/> | n8n Course: No Code AI Agent Builder | Simplilearn |
 | <img src="images/HP%20LIFE_logo.png" height="36"/> | Data Science & Analytics | HP LIFE |
 | <img src="images/HP%20LIFE_logo.png" height="36"/> | AI for Business Professionals | HP LIFE |
 | <img src="images/HP%20LIFE_logo.png" height="36"/> | AI for Beginners | HP LIFE |
-| <img src="images/Huawei_logo.png" height="36"/> | Huawei Certified Cloud Developer Associate – AI | Huawei |
 
 ---
 
